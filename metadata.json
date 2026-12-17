@@ -1,0 +1,10 @@
+{
+  "name": "SnapAttend: Seamless Facial Recognition Attendance for Modern Classrooms",
+  "description": "Seamless Facial Recognition Attendance for Modern Classrooms featuring multi-role student, teacher, and admin portals, monthly attendance tracking, and comprehensive reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
